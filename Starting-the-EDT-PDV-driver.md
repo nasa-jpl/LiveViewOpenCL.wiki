@@ -2,9 +2,9 @@
 The EDT PDV driver is the enabling technology behind the CLCamera class, and provides a frame grabber to Camera Link output devices. The driver software is compatible with Linux and Windows only, so the CLCamera is disabled on MacOS systems. Installing the EDT driver requires building from source and linking against the Linux kernel source, so ensure that the Operating system is compatible with the target machine (As of August 2018, Ubuntu 18.04 or earlier, RedHat 7 or earlier: i.e., v2.6.18 through 4.15 kernels).
 
 The first section of this tutorial will cover first-time installation of the EDT driver on a new machine. The second section will discuss initializing the driver on startup, which is currently a maintenance task needed to use the Camera Link driver.
-1. [Installation](https://github.jpl.nasa.gov/aviris/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver/#installation)
+1. [Installation](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver/#installation)
 
-2. [Restarting the PDV driver](https://github.jpl.nasa.gov/aviris/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver/#restarting-the-pdv-driver)
+2. [Restarting the PDV driver](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver/#restarting-the-pdv-driver)
 
 # Installation
 ## Requirements
