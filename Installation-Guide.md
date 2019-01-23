@@ -79,7 +79,7 @@ Some installations of Ubuntu will not have OpenCL installed by default. In that 
 LiveView is compatible with Camera Link interfaces, which is a type of serial interface commonly used for connecting high-throughput devices to a computer. Engineering Design Team (EDT) provides an API for developing software to read from camera link devices using C++.
 
 ### Installing the EDT PDV driver
-* See also: [Starting the EDT PDV driver](https://github.jpl.nasa.gov/aviris/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver)
+* See also: [Starting the EDT PDV driver](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Starting-the-EDT-PDV-driver)
 
 To begin, go to the [EDT PDV downloads page](https://edt.com/file-category/pdv/). Select the Linux (.run) file option and download the script, you may have to right click and choose "Save Page As" if a plain text document opens up.
 
