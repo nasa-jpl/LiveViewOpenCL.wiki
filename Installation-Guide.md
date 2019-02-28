@@ -1,21 +1,28 @@
 # Installation Guide for LiveView
-LiveView must be built from source, rather than installed as a pre-compiled executable because it is in active development. To begin, obtain a copy of the source from the JPL GitHub by cloning the repository, entering this command in a terminal:
+LiveView must be built from source, rather than installed as a pre-compiled executable because it is in active development. If there is sufficient demand for a particular platform, please open an [issue](https://github.com/nasa-jpl/LiveViewOpenSource/issues) mentioning the need for a pre-compiled binary. To begin, obtain a copy of the source from the GitHub by cloning the repository, entering this command in a terminal:
 
 ```
-    $ git clone https://github.jpl.nasa.gov/jryan/LiveView-Experimental
+    $ git clone https://github.com/nasa-jpl/LiveViewOpenSource
 ```
 
-For git to work properly, ensure that you have logged into [JPL GitHub](https://github.jpl.nasa.gov/) at least once. If you wish to contribute to LiveView, and have not done so in the past, please configure your git profile at the terminal:
+If you wish to contribute to LiveView, and have not done so in the past, please configure your git profile at the terminal:
 
 ```
     $ git config --global user.name jryan
     $ git config --global user.email Jacqueline.Ryan@jpl.nasa.gov
 ```
 
-Replacing "jryan" in the example above with your own username, and "Jacqueline.Ryan@jpl.nasa.gov" with your own email (preferably a JPL email address).
+Replacing "jryan" in the example above with your own username, and "Jacqueline.Ryan@jpl.nasa.gov" with your own email.
 
 ## Installing on Unix-based Operating Systems
-Once a copy of the source has been obtained, enter the source directory and open the LiveView.pro file in QtCreator. If QtCreator is not on the target machine, it can be installed using the package manager provided by the Linux distribution used on that machine. For instance, on Ubuntu and Debian, this would be:
+Once a copy of the source has been obtained, enter the source directory and open the LiveView.pro file in [QtCreator](https://doc.qt.io/qtcreator/). QtCreator is an IDE developed by the Qt Company, and is the editor used to develop LiveView. It is not required if the user does not plan to modify the code of LiveView.
+
+```
+    $ open LiveView.pro       # on MacOS
+    $ qtcreator LiveView.pro  # on Linux
+```
+
+If QtCreator is not on the target machine, it can be installed using the package manager provided by the Linux distribution used on that machine. For instance, on Ubuntu and Debian, this would be:
 
 ```
     $ sudo apt-get install qtcreator
@@ -30,7 +37,7 @@ As an additional resource, Qt provides an [online installation document](https:/
 Additional documentation for installing Qt is also provided for [RedHat and CentOS](https://wiki.qt.io/How_to_Install_Qt_5_and_Qwt_on_CentOS_6). On MacOS:
 
 ```
-    $ brew install qt
+    $ brew cask install qt-creator
 ```
 
 Launch QtCreator, and open LiveView.pro within the new folder containing the program source. Select "Configure Project" in the window that opens, then wait for the source to be parsed and loaded in. Optionally, go to the Projects pane in QtCreator by selecting the wrench icon in the top left. In this view, under Build Steps, click the Details button for Make, the second of the two steps. Inside there, under "Make arguments:" enter "-j".
