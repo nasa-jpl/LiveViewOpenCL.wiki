@@ -1,4 +1,16 @@
 # Installation Guide for LiveView
+## Quick Guide
+Run these commands:
+```
+    $ git clone https://github.com/nasa-jpl/LiveViewOpenSource
+    $ sudo apt-get install qt5-default     # Ubuntu/Debian
+    $ brew install qt                      # MacOS
+    $ cd LiveViewOpenSource/
+    $ qmake
+    $ make -j
+```
+
+## Detailed Guide
 LiveView must be built from source, rather than installed as a pre-compiled executable because it is in active development. If there is sufficient demand for a particular platform, please open an [issue](https://github.com/nasa-jpl/LiveViewOpenSource/issues) mentioning the need for a pre-compiled binary. To begin, obtain a copy of the source from the GitHub by cloning the repository, entering this command in a terminal:
 
 ```
