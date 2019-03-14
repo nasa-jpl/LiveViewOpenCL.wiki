@@ -27,6 +27,14 @@ If you wish to contribute to LiveView, and have not done so in the past, please 
 Replacing "jryan" in the example above with your own username, and "Jacqueline.Ryan@jpl.nasa.gov" with your own email.
 
 ## Installing on Unix-based Operating Systems
+### Getting Qt
+[Qt](https://www.qt.io/) is a library for building desktop applications and is the main dependency of LiveView. To build the source, a copy of Qt 5.6 or newer is required. This software is free and can be installed via the one of the following methods:
+
+* On Debian or Ubuntu: `sudo apt-get install qt5-default`
+* On MacOS: `brew install qt`
+* Alternatively, follow the [installation instructions on the Qt website](https://www.qt.io/download-qt-installer) 
+
+### Getting QtCreator (Recommended, but Optional)
 Once a copy of the source has been obtained, enter the source directory and open the LiveView.pro file in [QtCreator](https://doc.qt.io/qtcreator/). QtCreator is an IDE developed by the Qt Company, and is the editor used to develop LiveView. It is not required if the user does not plan to modify the code of LiveView.
 
 ```
