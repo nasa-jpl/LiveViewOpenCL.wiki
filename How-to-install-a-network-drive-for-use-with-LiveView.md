@@ -1,8 +1,8 @@
-
+# Background
+This procedure describes how to install a networked drive on a data server using the NFS protocol and mount on a client server so that LiveView can display data in real-time over ethernet. 
 ***
-Description<br/>This procedure describes how to install a networked drive on a data server using the NFS protocol and mount on a client server so that LiveView can display data in real-time over ethernet. 
-***
-# Install NFS on LVDS Data server (e.g., RDUCE2 in 303-214) 
+# Procedure
+## Install NFS on LVDS Data server (e.g., RDUCE2 in 303-214) 
 1. Check the disk to see which file system you would like to mount.
 ```
     $ df -h
