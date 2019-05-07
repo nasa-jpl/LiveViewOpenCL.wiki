@@ -76,7 +76,9 @@ Starting NFS daemon:                                       [  OK  ]
 # Setup of LiveView Client (e.g., RDUCE5 in 303-214) 
 NOTE: do not use `nfs3`; use `nfs`.
 
-1. Modify `/ etc/fstab. Note that the important lines are `LABEL=RDUCE_DATA` and `rduce2:/data`. If you cannot ping the server by name, you should replace rduce2 with the server's IP address.
+1. Modify `/etc/fstab`. Note that the important lines are `LABEL=RDUCE_DATA` and `rduce2:/data`. If you cannot ping the server by name, you should replace rduce2 with the server's IP address.
+
+### **WARNING**: _**DO NOT EDIT THE OTHER LINES OF THIS FILE. DO NOT COPY FROM THE EXAMPLE. IF YOU MESS UP THE UUID VALUES IN THE ROOT LINES THE OS WILL NOT BE ABLE TO MOUNT ROOT AND THE SYSTEM WILL BE BRICKED WHEN YOU REBOOT**_ 
 ```
     $ sudo vim /etc/fstab
     $ more /etc/fstab
@@ -87,10 +89,10 @@ NOTE: do not use `nfs3`; use `nfs`.
 # Accessible filesystems, by reference, are maintained under "/dev/disk"
 # See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
 #
-UUID=6cc2c65f-a5ef-4111-9546-1317566bdc77 /                       ext4    defaults        1 1
-UUID=4fd431b2-16d7-497b-82ec-a68bf5cc12c4 /boot                   ext4    defaults        1 2
-UUID=c08a3ece-269f-4d07-923b-12687fa28032 /home                   ext4    defaults        1 2
-UUID=e5a12a52-023f-4d89-b278-0eee08429fd4 swap                    swap    defaults        0 0
+UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /                       ext4    defaults        1 1
+UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /boot                   ext4    defaults        1 2
+UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /home                   ext4    defaults        1 2
+UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX swap                    swap    defaults        0 0
 LABEL=RDUCE_data                          /data                   ext4
 defaults,discard,data=writeback,noatime,commit=15        1 0
 tmpfs                   /dev/shm                tmpfs   defaults        0 0
