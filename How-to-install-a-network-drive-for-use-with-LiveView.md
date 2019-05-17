@@ -89,18 +89,11 @@ NOTE: do not use `nfs3`; use `nfs`.
 # Accessible filesystems, by reference, are maintained under "/dev/disk"
 # See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info
 #
-UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /                       ext4    defaults        1 1
-UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /boot                   ext4    defaults        1 2
-UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX /home                   ext4    defaults        1 2
-UUID=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX swap                    swap    defaults        0 0
-LABEL=RDUCE_data                          /data                   ext4
-defaults,discard,data=writeback,noatime,commit=15        1 0
-tmpfs                   /dev/shm                tmpfs   defaults        0 0
-devpts                  /dev/pts                devpts  gid=5,mode=620  0 0
-sysfs                   /sys                    sysfs   defaults        0 0
-proc                    /proc                   proc    defaults        0 0
-rduce2:/data            /mnt/rduce2_data        nfs       defaults 0 0
+...
+137.79.152:/data            /mnt/rduce2_data        nfs       auto,nofail,noatime,nolock,intr,tcp,actimeo=1800 0 0
 ```
+
+Use the IP address instead of the hostname of "rduce2", and add the options instead of "defaults" to make the mounting safer and more consistent.
 
 ## Create a data directory and mount it
 The client will need to have its own directory that contains the NFS-mounted data. By convention, this is typically put into the `/mnt/` directory from root. The data is accessible from here, but does not actually take up disk space on the host machine.
