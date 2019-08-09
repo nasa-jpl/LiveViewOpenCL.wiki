@@ -6,9 +6,17 @@ Run these commands:
     $ sudo apt-get install qt5-default     # Ubuntu/Debian
     $ brew install qt                      # MacOS
     $ cd LiveViewOpenSource/
+** If installing with the CameraLink interface enabled, see below **
     $ qmake
     $ make -j
 ```
+To install LiveView with the CameraLink interface available, first check [Installing the EDT PDV Driver](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Installation-Guide#Installing-the-EDT-PDV-Driver):
+```
+    $ sudo /opt/EDTpdv/setup.sh
+    $ initcam -f /path/to/XXXX.cfg # camera config file
+    $ take
+```
+Note that there is a test camera configuration file called NGIS.cfg in the source directory of LiveViewOpenSource.
 
 ## Detailed Guide
 LiveView must be built from source, rather than installed as a pre-compiled executable because it is in active development. If there is sufficient demand for a particular platform, please open an [issue](https://github.com/nasa-jpl/LiveViewOpenSource/issues) mentioning the need for a pre-compiled binary. To begin, obtain a copy of the source from the GitHub by cloning the repository, entering this command in a terminal:
