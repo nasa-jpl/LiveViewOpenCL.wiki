@@ -57,4 +57,11 @@ Check that the driver has been mounted properly by running the `take` command:
     /opt/EDTpdv/take
 ```
 If there are no errors, timeouts, or overruns, LiveView is ready to be used in CLCamera mode.
+
+Sometimes, the camera config file is not the default. If the camera connected to the computer does not match the configuration file provided with LiveView, the image may "scroll" up or down across the screen, or the image may not look correct. Many more camera configuration files can be found here:
+```
+    $ cd /opgs/EDTpdv/camera_config
+    $ initcam -f itb.cfg # for example
+```
+The specific configuration file will vary depending on the camera in use.
     
