@@ -136,6 +136,14 @@ Next, run the following two commands:
 
 The path to NGIS.cfg is the path to the top-level directory of the repository containing LiveView. If those commands succeed, then EDT is now configured to run on your machine. Each time the machine is rebooted, the `initcam` step will need to be re-run before starting LiveView. It is also a good idea to run take to ensure that the camera is working.
 
+Sometimes, the camera config file is not the default. If the camera connected to the computer does not match the configuration file provided with LiveView, the image may "scroll" up or down across the screen, or the image may not look correct. Many more camera configuration files can be found here:
+```
+    $ cd /opgs/EDTpdv/camera_config
+    $ initcam -f itb.cfg # for example
+```
+
+The specific configuration file will vary depending on the camera in use.
+
 ### Configuring LiveView to use a CameraLink interface
 When starting up LiveView for the first time, a window will open asking the user to select which type of interface to use as a data input, either the SSD (in xio format), an ENVI format file, or a Camera Link device connected directly to the system.
 
