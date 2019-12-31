@@ -10,12 +10,20 @@ Run these commands:
     $ qmake
     $ make -j
 ```
-To install LiveView with the CameraLink interface available, first check [Installing the EDT PDV Driver](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Installation-Guide#Installing-the-EDT-PDV-Driver):
+Due to copyright issues, the EDT Camera Link source is not packaged with LiveView. To install LiveView with the CameraLink interface available, first check [Installing the EDT PDV Driver](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Installation-Guide#Installing-the-EDT-PDV-Driver):
 ```
     $ sudo /opt/EDTpdv/setup.sh
     $ initcam -f /path/to/XXXX.cfg # camera config file
     $ take
 ```
+Then move to the LiveView top-level directory:
+```
+    $ mkdir EDT_include
+    $ cp /opt/EDTpdv/*.h EDT_include/*.h
+    $ mkdir lib
+    $ cp /opt/EDTpdv/libpdv.a lib/
+```
+Lastly, edit the LiveView.pro file to *uncomment* the line `DEFINES += USE_EDT`
 Note that there is a test camera configuration file called NGIS.cfg in the source directory of LiveViewOpenSource.
 
 ## Detailed Guide
