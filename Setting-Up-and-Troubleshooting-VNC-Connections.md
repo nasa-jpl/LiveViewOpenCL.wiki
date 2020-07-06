@@ -2,6 +2,7 @@
 Download VNC Viewer here: https://www.realvnc.com/en/connect/download/viewer/
 If the VNC Server hasn't been setup already, it needs to be setup on the desktop you are trying to connect to. Download VNC Server here: https://www.realvnc.com/en/connect/download/vnc/ . The setup of the VNC Server includes setting a username and password to be used when connecting using the VNC Viewer.
 Once the VNC Server and VNC Viewer are downloaded and set up you will be able to connect to the remote desktop on VNC Server.
+
 **Note:** This connection might be unsecure. If you want a secure connection look at the [For a Secure Connection](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Setting-Up-and-Troubleshooting-VNC-Connections#for-a-secure-connection) section.
 When the VNC Viewer is opened there will be a window with a place to enter in the IP Address. Here you will enter your IP Address. Before connecting be sure to connect to the VPN.
 If you enter only the IP Address and it doesn't connect then try to enter the IP Address with a remote port such as ```IP_ADDRESS:1```, ```IP_ADDRESS:5901```, or ```IP_ADDRESS::5901```.
