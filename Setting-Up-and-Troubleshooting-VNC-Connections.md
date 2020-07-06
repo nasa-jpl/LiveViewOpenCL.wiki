@@ -76,4 +76,4 @@ vncconfig -iconic &
 #gnome-session &
 ```
 ## Troubleshooting
-If you try to connect and a window with a grey screen with an X cursor shows up then try to connect to a different remote port. If that doesn't work then check that your VNC xstartup file is exactly like [the one shown above](https://github.com/cristina95138/N-A/blob/master/README.md#editing-the-vnc-xstartup-file).
+If you try to connect and a window with a grey screen with an X cursor shows up then try to connect to a different remote port. If that doesn't work then check that your VNC xstartup file is exactly like [the one shown above](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Setting-Up-and-Troubleshooting-VNC-Connections#editing-the-vnc-xstartup-file).
