@@ -2,7 +2,7 @@
 Download VNC Viewer here: https://www.realvnc.com/en/connect/download/viewer/
 If the VNC Server hasn't been setup already, it needs to be setup on the desktop you are trying to connect to. Download VNC Server here: https://www.realvnc.com/en/connect/download/vnc/ . The setup of the VNC Server includes setting a username and password to be used when connecting using the VNC Viewer.
 Once the VNC Server and VNC Viewer are downloaded and set up you will be able to connect to the remote desktop on VNC Server.
-**Note:** This connection might be unsecure. If you want a secure connection look at the [For a Secure Connection](https://github.com/cristina95138/N-A/blob/master/README.md#for-a-secure-connection) section.
+**Note:** This connection might be unsecure. If you want a secure connection look at the [For a Secure Connection](https://github.com/nasa-jpl/LiveViewOpenSource/wiki/Setting-Up-and-Troubleshooting-VNC-Connections#for-a-secure-connection) section.
 When the VNC Viewer is opened there will be a window with a place to enter in the IP Address. Here you will enter your IP Address. Before connecting be sure to connect to the VPN.
 If you enter only the IP Address and it doesn't connect then try to enter the IP Address with a remote port such as ```IP_ADDRESS:1```, ```IP_ADDRESS:5901```, or ```IP_ADDRESS::5901```.
 When prompted enter the password for the remote desktop you are trying to connect to.
@@ -33,11 +33,17 @@ $ ssh rduce@IP_ADDRESS -L 5901:localhost:5901
 ```
 You will then be prompted to enter in the password for the remote desktop.
 To connect to the VNC session we setup, follow these steps. First, click on the "Go" menu and choose connect to server.
-![alt text](https://github.com/cristina95138/N-A/blob/master/mac-vnc-1.png)
+
+[[https://github.com/nasa-jpl/LiveViewOpenSource/blob/master/examples/img/mac-vnc-1.png]]
+
 MacOS has a VNC Viewer already built into it. For the Server Address, type ```vnc://localhost:5901``` where 5901 was the port we forwarded above.
-![alt text](https://github.com/cristina95138/N-A/blob/master/mac-vnc-2.png)
+
+[[https://github.com/nasa-jpl/LiveViewOpenSource/blob/master/examples/img/mac-vnc-2.png]]
+
 If you set up a password for your VNC session, it will then prompt you to enter it.
-![alt text](https://github.com/cristina95138/N-A/blob/master/mac-vnc-3.png)
+
+[[https://github.com/nasa-jpl/LiveViewOpenSource/blob/master/examples/img/mac-vnc-3.png]]
+
 A window will open up and you should now be connected to the Linux machine via VNC.
 ### Editing the VNC xstartup File
 First go into your xstartup file. This is the standard location of the VNC xstartup file on Linux:
